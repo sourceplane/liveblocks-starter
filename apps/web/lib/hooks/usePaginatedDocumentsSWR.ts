@@ -67,7 +67,7 @@ export function usePaginatedDocumentsSWR(
   );
   const { data, size, isValidating, error } = result;
 
-  // More info, as used in useSWR docs: https://swr.vercel.app/examples/infinite-loading
+  // As in the useSWR docs' infinite-loading example
   const isLoadingInitialData = !data && !error;
   const isLoadingMore =
     isLoadingInitialData ||
